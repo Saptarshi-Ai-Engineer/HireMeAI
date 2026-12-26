@@ -11,6 +11,12 @@ HireMeAI transforms a traditional static resume into an interactive AI portfolio
 
 > Note: The backend is hosted on Render's free tier. The first response after inactivity may take 50 seconds or more.
 
+
+## Application Screenshot
+
+![HireMeAI Chatbot Interface](screenshots/hiremeai-demo.png)
+
+
 ## Key Features
 
 - AI-powered resume question answering
