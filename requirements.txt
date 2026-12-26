@@ -7,7 +7,6 @@ distro==1.9.0
 fastapi==0.168.5
 groq==1.7.0
 h11==0.16.0
--e file:///C:/Users/SAPTARSHI/padho_with_saptarshi/week2/hiremeai
 httpcore==1.0.9
 httpx==0.29.0
 idna==3.22
