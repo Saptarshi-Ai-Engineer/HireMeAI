@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireMeAI | Saptarshi Ghosh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">HireMe<span>AI</span></div>
+            <p>AI-Powered Interactive Resume</p>
+        </header>
+
+        <section class="profile">
+            <h1>Meet Saptarshi Ghosh</h1>
+            <p>Computer Science Graduate | Aspiring AI Engineer</p>
+
+            <a href="https://github.com/Saptarshi-Ai-Engineer/HireMeAI"
+               target="_blank" rel="noopener noreferrer">
+                View GitHub Project
+            </a>
+        </section>
+
+        <div class="chat-box" id="chat-box" aria-live="polite">
+
+            <div class="message bot-message">
+                Hello! I'm Saptarshi's AI assistant.
+                Ask me anything about his skills, education,
+                projects and professional background.
+            </div>
+
+        </div>
+
+        <div class="suggestions">
+            <button onclick="askQuestion('Tell me about yourself')">
+                About Me
+            </button>
+
+            <button onclick="askQuestion('What are your technical skills?')">
+                Technical Skills
+            </button>
+
+            <button onclick="askQuestion('Tell me about your projects')">
+                Projects
+            </button>
+
+            <button onclick="askQuestion('What is your educational background?')">
+                Education
+            </button>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input"
+                   aria-label="Your question"
+                   placeholder="Ask me anything..."
+                   autocomplete="off">
+
+            <button id="send-btn" onclick="sendMessage()">
+                Send
+            </button>
+        </div>
+
+        <footer>
+            Powered by FastAPI, Groq and Generative AI
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
