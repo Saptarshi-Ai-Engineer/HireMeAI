@@ -9,7 +9,11 @@ function addMessage(message, type) {
     const messageDiv = document.createElement("div");
 
     messageDiv.className = `message ${type}-message`;
-    messageDiv.textContent = message;
+        if (type === "bot") {
+        messageDiv.innerHTML = DOMPurify.sanitize(marked.parse(message));
+    } else {
+        messageDiv.textContent = message;
+    } 
 
     chatBox.appendChild(messageDiv);
     chatBox.scrollTop = chatBox.scrollHeight;
@@ -51,7 +55,7 @@ async function sendMessage(question) {
 
         const data = await response.json();
 
-        loadingMessage.textContent = data.answer;
+        loadingMessage.innerHTML = DOMPurify.sanitize(marked.parse(data.answer));
 
     } catch (error) {
         loadingMessage.textContent =
