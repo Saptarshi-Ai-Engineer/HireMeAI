@@ -1,9 +1,11 @@
+from fastapi.middleware.cors import CORSMiddleware
 import json
 import os
 import time
 from pathlib import Path
 from dotenv import load_dotenv
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from groq import Groq
 from pydantic import BaseModel
 from pypdf import PdfReader
@@ -17,6 +19,17 @@ model = "openai/gpt-oss-120b"
 
 
 app=FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://127.0.0.1:5500",
+        "http://localhost:5500"
+    ],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 
 
 class Experience(BaseModel):
